@@ -16,7 +16,7 @@ A simple Wisp protocol server using Node.js and @mercuryworkshop/wisp-js, ready 
 
 1. **Clone the repository or download the code:**
    ```sh
-   git clone <your-repo-url>
+   git clone https://github.com/ghostproxyofficial/wisp-server.git
    cd wisp-server
    ```
 
